@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cornerly Support | Co Digit</title>
+  <meta name="description" content="Help with Cornerly, the macOS menu bar app that gives every display rounded screen corners: enabling corners, radius, bottom corners, launch at login and the menu bar icon." />
+  <link rel="canonical" href="https://codigit.io/apps/cornerly/support" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://codigit.io/apps/cornerly/support" />
+  <meta property="og:title" content="Cornerly Support | Co Digit" />
+  <meta property="og:description" content="Help with Cornerly, the macOS menu bar app that gives every display rounded screen corners." />
+  <meta property="og:image" content="https://codigit.io/apps/icons/cornerly.png" />
+  <meta property="og:site_name" content="Co Digit" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Cornerly Support | Co Digit" />
+  <meta name="twitter:description" content="Help with Cornerly, the macOS menu bar app that gives every display rounded screen corners." />
+  <meta name="twitter:image" content="https://codigit.io/apps/icons/cornerly.png" />
+  <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/fonts/inter.css" />
+  <link rel="stylesheet" href="/site.css" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --bg: #0a0a0a; --bg2: #111111; --border: #222222; --muted: #888; --accent: #c1121f; --nav-bg: rgba(10,10,10,0.9); --text: #f0f0f0; --white: #ffffff; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; }
+
+    nav {
+      position: sticky; top: 0; z-index: 100;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 20px 60px;
+      backdrop-filter: blur(20px);
+      background: var(--nav-bg);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-logo { font-size: 18px; font-weight: 900; letter-spacing: -0.5px; color: #fff; text-decoration: none; }
+    .nav-logo span { color: var(--accent); }
+    .logo-dot { display: inline-block; animation: codigit-blink 2s ease-in-out infinite; }
+    @keyframes codigit-blink { 0%, 100% { color: var(--white); } 50% { color: var(--accent); } }
+    @media (prefers-reduced-motion: reduce) { .logo-dot { animation: none; } }
+    .nav-right { display: flex; align-items: center; gap: 20px; }
+    nav a.back { font-size: 13px; color: var(--muted); text-decoration: none; transition: color 0.2s; }
+    nav a.back:hover { color: #fff; }
+
+    .page { max-width: 760px; margin: 0 auto; padding: 72px 24px 120px; }
+    .label { font-size: 11px; font-weight: 700; letter-spacing: 2px; color: var(--accent-text); text-transform: uppercase; margin-bottom: 16px; }
+    h1 { font-size: 48px; font-weight: 900; letter-spacing: -1.5px; color: #fff; line-height: 1.1; margin-bottom: 16px; }
+    .meta { font-size: 15px; color: var(--muted); margin-bottom: 56px; padding-bottom: 40px; border-bottom: 1px solid var(--border); }
+    h2 { font-size: 20px; font-weight: 700; color: #fff; margin: 48px 0 16px; }
+    p { color: #bbb; margin-bottom: 16px; font-size: 15px; }
+    ol, ul { color: #bbb; font-size: 15px; padding-left: 20px; margin-bottom: 16px; }
+    li { margin-bottom: 8px; }
+    a { color: var(--accent-text); }
+
+    .faq details { border-bottom: 1px solid var(--border); }
+    .faq details:first-child { border-top: 1px solid var(--border); }
+    .faq summary {
+      cursor: pointer; list-style: none;
+      display: flex; justify-content: space-between; align-items: center; gap: 16px;
+      padding: 18px 0; min-height: 44px;
+      font-size: 16px; font-weight: 600; color: #fff;
+    }
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq summary::after { content: '+'; color: var(--muted); font-size: 20px; font-weight: 400; flex-shrink: 0; }
+    .faq details[open] summary::after { content: '−'; }
+    .faq summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 4px; }
+    .faq .answer { padding: 0 0 20px; }
+    .faq .answer p:last-child, .faq .answer ol:last-child { margin-bottom: 0; }
+
+    .contact-card { background: var(--bg2); border: 1px solid var(--border); border-radius: 16px; padding: 28px; margin-top: 8px; }
+    .contact-card p { margin-bottom: 20px; }
+    .cta-row { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      padding: 12px 22px; border-radius: 8px;
+      font-size: 14px; font-weight: 600; font-family: inherit;
+      text-decoration: none; border: 1px solid transparent; cursor: pointer;
+      transition: all 0.2s;
+    }
+    .btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .btn-primary:hover { opacity: 0.85; transform: translateY(-1px); }
+
+    footer { text-align: center; padding: 32px 24px; border-top: 1px solid var(--border); font-size: 13px; color: var(--muted); }
+    footer a { color: var(--muted); text-decoration: none; }
+    footer a:hover { color: #fff; }
+
+    @media (max-width: 700px) {
+      nav { padding: 16px 20px; }
+      h1 { font-size: 32px; }
+      .page { padding: 48px 20px 80px; }
+    }
+    @media (max-width: 768px) { nav { padding-right: 76px; } }
+  </style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<button class="site-mobile-toggle" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+<div class="site-mobile-menu" aria-label="Mobile navigation">
+  <button class="site-mobile-close" type="button" aria-label="Close menu">×</button>
+  <a href="/">Home</a><a href="/services">Services</a><a href="/blog/">Notes</a>
+  <a href="/apps/">Apps</a><a href="/manifesto">Manifesto</a>
+  <a class="site-mobile-cta" href="/contact">Get in touch</a>
+</div>
+
+<nav>
+  <a href="/" class="nav-logo">CO<span class="logo-dot">.</span>DIGIT</a>
+  <ul class="nav-links">
+    <li><a href="/#services">Capabilities</a></li>
+    <li><a href="/#ai">AI-Powered</a></li>
+    <li><a href="/#about">About</a></li>
+    <li><a href="/#certs">Certifications</a></li>
+    <li><a href="/services">Services</a></li>
+    <li><a href="/blog/">Notes</a></li>
+    <li><a href="/apps/">Apps</a></li>
+    <li><a href="/contact" class="nav-cta">Get in touch</a></li>
+  </ul>
+  <div class="nav-right">
+    <div class="lang-switcher lang-switcher--en-only" role="group" aria-label="Language">
+      <button class="lang-btn active" type="button" aria-pressed="true">EN</button>
+      <span class="lang-sep" aria-hidden="true">|</span>
+      <span class="lang-btn" aria-disabled="true" title="This page is in English only">HR</span>
+    </div>
+  </div>
+</nav>
+
+<main id="main" class="page">
+  <p class="label">Cornerly · Support</p>
+  <h1>Cornerly support</h1>
+  <p class="meta">Everything about rounding your screen corners: turning them on, the radius, bottom corners, launch at login and the menu bar icon. If your question is not here, email <a href="mailto:marino@codigit.io">marino@codigit.io</a> and a real person will reply.</p>
+
+  <h2>Frequently asked questions</h2>
+  <div class="faq">
+    <details>
+      <summary>What does Cornerly do?</summary>
+      <div class="answer">
+        <p>Cornerly rounds the physical corners of your screen, so the display looks like a modern MacBook. It works on the built-in display and on every external monitor. It rounds the <strong>screen</strong>, not individual app windows, and lives quietly in the menu bar.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>How do I turn rounded corners on or off?</summary>
+      <div class="answer">
+        <p>Click the Cornerly icon in the menu bar and toggle <strong>Rounded Corners</strong>. Your choice is remembered the next time you open the app.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Can I round all four corners, not just the top two?</summary>
+      <div class="answer">
+        <p>Yes. By default Cornerly rounds the top two corners. Open the menu and turn on <strong>Include Bottom Corners</strong> to round all four.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>How do I change how rounded the corners are?</summary>
+      <div class="answer">
+        <p>Use the <strong>Radius</strong> slider in the menu. You can set it anywhere from 4 to 40 points; the default is 12. The screen updates as you drag.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Do the corners get in the way of clicks?</summary>
+      <div class="answer">
+        <p>No. The corner overlays are click-through, so anything under them — the Apple menu, window controls, the Dock — still responds normally. Cornerly only draws the rounded mask; it never captures your clicks.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Can Cornerly start automatically when I log in?</summary>
+      <div class="answer">
+        <p>Yes. Turn on <strong>Launch at Login</strong> in the menu. This works once Cornerly is in your Applications folder, so move the app there first if you haven't.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>I hid the menu bar icon. How do I get it back?</summary>
+      <div class="answer">
+        <p><strong>Hide Menu Bar Icon</strong> keeps Cornerly running but removes its icon. To bring the icon back, open Cornerly again from your Applications folder (or Launchpad) — relaunching restores the menu bar icon without losing your settings.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>The corners don't follow a monitor I just plugged in?</summary>
+      <div class="answer">
+        <p>Cornerly watches for display changes and redraws the corners automatically when you plug or unplug a monitor. If a display is ever missed, toggle <strong>Rounded Corners</strong> off and on from the menu to force a refresh.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Does Cornerly collect any data?</summary>
+      <div class="answer">
+        <p>No. Cornerly collects nothing, has no network access and is sandboxed. Your settings are stored only on your Mac. See the <a href="/apps/cornerly/privacy">privacy policy</a>.</p>
+      </div>
+    </details>
+  </div>
+
+  <h2>Contact</h2>
+  <div class="contact-card">
+    <p>Found a bug or have an idea? Email me with your Mac model and macOS version, and a screenshot if it helps.</p>
+    <div class="cta-row">
+      <a href="mailto:marino@codigit.io?subject=Cornerly%20support" class="btn btn-primary">Email marino@codigit.io</a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <p>© 2026 Co Digit d.o.o. · Zagreb, Croatia · <a href="/apps/cornerly/privacy">Privacy policy</a> · <a href="/">codigit.io</a></p>
+</footer>
+
+<script src="/site.js" defer></script>
+</body>
+</html>
