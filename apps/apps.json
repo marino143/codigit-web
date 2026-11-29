@@ -1,5 +1,26 @@
 [
   {
+    "slug": "cornerly",
+    "name": "Cornerly",
+    "tagline_en": "Rounded corners on every display your Mac drives, built-in and external. Set from the menu bar. On the Mac App Store.",
+    "tagline_hr": "Zaobljeni kutovi na svakom ekranu spojenom na vaš Mac, ugrađenom i vanjskom. Namješta se iz menu bara. Na Mac App Storeu.",
+    "description_en": "Cornerly is a menu bar app that rounds the corners of every display connected to your Mac, so external monitors get the same soft outline as a MacBook screen. Top corners by default, bottom corners optional, radius from 4 to 40 pt, launch at login and an option to hide the menu bar icon. Each corner is a tiny click-through window, so nothing is ever blocked. Sandboxed, no network access, collects no data. Free, macOS 13 or later on Apple Silicon.",
+    "description_hr": "Cornerly je menu bar aplikacija koja zaobljuje kutove svakog ekrana spojenog na vaš Mac, pa vanjski monitori dobivaju isti mekani obris kao ekran MacBooka. Gornji kutovi po defaultu, donji po želji, radijus od 4 do 40 pt, pokretanje pri prijavi i opcija skrivanja ikone u menu baru. Svaki kut je maleni prozor kroz koji prolaze klikovi, pa ništa nije blokirano. Sandboxed, bez pristupa mreži, ne prikuplja podatke. Besplatno, macOS 13 ili noviji na Apple Siliconu.",
+    "category": "Utility",
+    "platform": "macOS (Apple Silicon)",
+    "kind": "appstore",
+    "version": "1.0",
+    "release_date": "2026-11-25",
+    "icon": "🖥️",
+    "icon_url": "/apps/icons/cornerly.png",
+    "download_url": "https://apps.apple.com/us/app/cornerly-rounded-corners/id6834411000",
+    "support_url": "https://codigit.io/apps/cornerly/support",
+    "privacy_url": "https://codigit.io/apps/cornerly/privacy",
+    "buymeacoffee_url": "https://buymeacoffee.com/marino143",
+    "linkedin_posts": [],
+    "featured": true
+  },
+  {
     "slug": "doma",
     "name": "Doma",
     "tagline_en": "A private messenger for the two of you. Pair two iPhones with one QR code; messages, photos, voice and live location are end-to-end encrypted and synced through your own iCloud. Coming soon to the App Store.",
