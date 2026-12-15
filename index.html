@@ -1093,7 +1093,7 @@
       <h3 data-i18n="svc.1.title">A senior engineer in your team</h3>
       <p data-i18n="svc.1.desc">A full-time developer who joins your standups, your repository and your code review, and works your hours. Billed monthly in USD or EUR.</p>
       <div class="service-tags">
-        <a class="service-tag" href="/services/nearshore-software-development" style="text-decoration:none;" data-i18n="svc.1.link">How it works →</a>
+        <a class="service-tag" href="/services/nearshore-software-development" style="text-decoration:none;" data-i18n="svc.1.link">Hire a dedicated developer →</a>
       </div>
     </div>
     <div class="service-card">
@@ -1258,7 +1258,7 @@
       'trust.3t':'NDA standard','trust.3s':'Your code and IP are yours from day one. We sign your NDA before the first call.',
       'testi.label':'Client references','testi.h2':'What clients say about working with us','testi.desc':'Every quote below is taken word for word from a signed reference letter or a LinkedIn recommendation. Several of these relationships have run four and five years.',
       'svc.label':'How we work','svc.h2':'Three ways to work with us','svc.desc':'Most clients start with one senior engineer in their team and keep working with us for years. If you want a second opinion first, start with a call.',
-      'svc.1.title':'A senior engineer in your team','svc.1.desc':'A full-time developer who joins your standups, your repository and your code review, and works your hours. Billed monthly in USD or EUR.','svc.1.link':'How it works →',
+      'svc.1.title':'A senior engineer in your team','svc.1.desc':'A full-time developer who joins your standups, your repository and your code review, and works your hours. Billed monthly in USD or EUR.','svc.1.link':'Hire a dedicated developer →',
       'svc.2.title':'A product built end to end','svc.2.desc':'A web or mobile product taken from the first architecture decision to production. The code lives in your repository from day one, and the handover is documented.','svc.2.link':'Custom builds from $20,000 →',
       'svc.3.title':'Technical advice before you commit','svc.3.desc':'A 40-minute strategy session or a written project roadmap when you need an outside view on architecture, stack, timeline or budget.','svc.3.link':'Sessions from $349 →',
       'work.label':'Selected work','work.h2':"Recent work, in our clients' words",'work.desc':'Everything below is taken from what these clients have written about us publicly.',
@@ -1659,15 +1659,30 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Organization",
+  "@type": "ProfessionalService",
+  "@id": "https://codigit.io/#org",
   "name": "Co Digit",
+  "legalName": "Co Digit d.o.o.",
   "url": "https://codigit.io",
   "logo": "https://codigit.io/logo.svg",
+  "image": "https://codigit.io/og-image.png",
+  "email": "marino@codigit.io",
   "description": "Senior full-stack software engineers in Zagreb, Croatia, working embedded in US, UK and EU product teams.",
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Zagreb",
     "addressCountry": "HR"
+  },
+  "areaServed": ["United States", "United Kingdom", "European Union"],
+  "knowsAbout": ["Python", "Django", "FastAPI", "TypeScript", "React", "Next.js", "Astro", "React Native", "Swift", "PostgreSQL", "AWS", "WordPress", "AI integration", "Staff augmentation"],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Engagement models",
+    "itemListElement": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Dedicated senior developer", "url": "https://codigit.io/services/nearshore-software-development" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "End-to-end product build", "url": "https://codigit.io/services" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Technical strategy session", "url": "https://codigit.io/services" } }
+    ]
   },
   "founder": {
     "@type": "Person",
