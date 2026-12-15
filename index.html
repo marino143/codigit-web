@@ -4,21 +4,21 @@
   <meta charset="UTF-8" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Co Digit — Web Development & AI Solutions in Zagreb, Croatia</title>
-  <meta name="description" content="Zagreb software studio building fast web, mobile and macOS apps with practical AI integration for ambitious US, UK and EU teams." />
+  <title>Co Digit — Senior Full-Stack Engineers for US, UK & EU Teams</title>
+  <meta name="description" content="Senior full-stack engineers from Zagreb who join your team on your hours: Python, TypeScript, React and AWS. Embedded developers, product builds and technical advice." />
   <link rel="canonical" href="https://codigit.io/" />
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://codigit.io/" />
-  <meta property="og:title" content="Co Digit — Web Development & AI Solutions in Zagreb, Croatia" />
-  <meta property="og:description" content="Web development and AI consulting studio in Zagreb, Croatia. We build fast, search-optimized websites and modern apps for ambitious businesses." />
+  <meta property="og:title" content="Co Digit — Senior Full-Stack Engineers for US, UK & EU Teams" />
+  <meta property="og:description" content="Senior full-stack engineers from Zagreb who join your team on your hours: Python, TypeScript, React and AWS." />
   <meta property="og:image" content="https://codigit.io/og-image.png" />
   <meta property="og:locale" content="en_US" />
   <meta property="og:site_name" content="Co Digit" />
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Co Digit — Web Development & AI Solutions in Zagreb, Croatia" />
-  <meta name="twitter:description" content="Web development and AI consulting studio in Zagreb, Croatia. We build fast, search-optimized websites and modern apps for ambitious businesses." />
+  <meta name="twitter:title" content="Co Digit — Senior Full-Stack Engineers for US, UK & EU Teams" />
+  <meta name="twitter:description" content="Senior full-stack engineers from Zagreb who join your team on your hours: Python, TypeScript, React and AWS." />
   <meta name="twitter:image" content="https://codigit.io/og-image.png" />
   <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/fonts/inter.css" />
@@ -358,160 +358,12 @@
     }
     .client-link:hover .client-name { color: var(--text); opacity: 1; }
 
-    /* ─── AI SECTION ─── */
-    .ai-section {
-      background: var(--bg2);
-      border-top: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
-      position: relative;
-      overflow: hidden;
-    }
-
-    .ai-bg-lines {
-      position: absolute;
-      inset: 0;
-      background-image: repeating-linear-gradient(
-        -45deg,
-        transparent,
-        transparent 40px,
-        rgba(69,123,157,0.03) 40px,
-        rgba(69,123,157,0.03) 41px
-      );
-    }
-
-    .ai-inner {
-      position: relative;
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 80px;
-      align-items: center;
-    }
-
-    .ai-tag {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: rgba(69,123,157,0.12);
-      border: 1px solid rgba(69,123,157,0.3);
-      color: #6db6e8;
-      font-size: 12px;
-      font-weight: 600;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-      padding: 6px 14px;
-      border-radius: 100px;
-      margin-bottom: 24px;
-    }
-    .ai-tag svg { width: 14px; height: 14px; }
-
-    .ai-section h2 { letter-spacing: -1.5px; }
-    .ai-section h2 em { font-style: normal; color: #6db6e8; }
-
-    .ai-benefits {
-      margin-top: 36px;
-      display: flex;
-      flex-direction: column;
-      gap: 20px;
-    }
-
-    .ai-benefit {
-      display: flex;
-      gap: 16px;
-      align-items: flex-start;
-    }
-    .ai-benefit-accent { width: 32px; height: 3px; background: var(--accent); border-radius: 2px; margin-bottom: 16px; }
-    .ai-benefit-text strong {
-      display: block;
-      font-size: 15px;
-      font-weight: 600;
-      color: var(--white);
-      margin-bottom: 4px;
-    }
-    .ai-benefit-text p {
-      font-size: 14px;
-      color: var(--muted);
-      line-height: 1.6;
-    }
-
-    .ai-terminal {
-      background: #0d1117;
-      border: 1px solid #30363d;
-      border-radius: 12px;
-      overflow: hidden;
-      font-family: 'Courier New', monospace;
-    }
-    .ai-terminal-bar {
-      background: #161b22;
-      padding: 12px 16px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      border-bottom: 1px solid #30363d;
-    }
-    .dot { width: 12px; height: 12px; border-radius: 50%; }
-    .dot-r { background: #ff5f57; }
-    .dot-y { background: #febc2e; }
-    .dot-g { background: #28c840; }
-    .terminal-title {
-      margin-left: 8px;
-      font-size: 12px;
-      color: #8b949e;
-      font-family: 'Inter', sans-serif;
-    }
-    .ai-terminal-body {
-      padding: 24px;
-      font-size: 13px;
-      line-height: 1.8;
-    }
-    .t-comment { color: #8b949e; }
-    .t-prompt { color: #58a6ff; }
-    .t-output { color: #3fb950; }
-    .t-accent { color: #f78166; }
-    .t-white { color: #e6edf3; }
-    .t-line { display: block; margin-bottom: 2px; }
-    .cursor {
-      display: inline-block;
-      width: 8px;
-      height: 14px;
-      background: #58a6ff;
-      animation: blink 1s step-end infinite;
-      vertical-align: middle;
-    }
-    @keyframes blink {
-      0%, 100% { opacity: 1; }
-      50% { opacity: 0; }
-    }
-
-    .ai-metrics {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 1px;
-      background: #30363d;
-      border: 1px solid #30363d;
-      border-radius: 10px;
-      overflow: hidden;
-      margin-top: 16px;
-    }
-    .ai-metric {
-      background: #0d1117;
-      padding: 20px;
-      text-align: center;
-    }
-    .ai-metric-val {
-      font-size: 22px;
-      font-weight: 700;
-      color: #c9d1d9;
-      letter-spacing: -0.5px;
-    }
-    .ai-metric-lbl {
-      font-size: 11px;
-      color: #8b949e;
-      margin-top: 4px;
-      font-family: 'Inter', sans-serif;
-    }
-
     /* ─── SERVICES ─── */
     .services-section { background: var(--bg2); }
+    .services-grid.services-grid-3 { grid-template-columns: repeat(3, 1fr); }
+    .service-card a.service-tag { color: var(--text); }
+    .work-meta { font-size: 12px; font-weight: 600; color: var(--muted); margin-bottom: 12px; }
+    .proof-card .service-tags { margin-top: 20px; }
     .services-header {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -569,65 +421,6 @@
       color: var(--muted);
       border: 1px solid var(--border);
     }
-
-    /* ─── CERTS ─── */
-    .certs-section { background: var(--bg); }
-    .certs-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 16px;
-      margin-top: 48px;
-    }
-    .cert-card {
-      background: var(--bg2);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 28px 24px;
-      text-align: center;
-      transition: border-color 0.2s, transform 0.2s;
-    }
-    .cert-card:hover { border-color: var(--muted); transform: translateY(-2px); }
-    .cert-name {
-      font-size: 13px;
-      font-weight: 700;
-      color: var(--white);
-      margin-bottom: 6px;
-      line-height: 1.4;
-    }
-    .cert-issuer {
-      font-size: 11px;
-      color: var(--muted);
-    }
-
-    /* ─── CAPABILITIES ─── */
-    .caps-section {
-      background: var(--bg2);
-      border-top: 1px solid var(--border);
-    }
-    .caps-inner {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 40px;
-      margin-top: 60px;
-    }
-    .cap-group h4 {
-      font-size: 13px;
-      font-weight: 700;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-      color: var(--accent-text);
-      margin-bottom: 16px;
-    }
-    .cap-list { list-style: none; }
-    .cap-list li {
-      font-size: 14px;
-      color: var(--muted);
-      padding: 6px 0;
-      border-bottom: 1px solid rgba(255,255,255,0.04);
-      transition: color 0.2s;
-    }
-    .cap-list li:hover { color: var(--text); }
-    .cap-list li:last-child { border-bottom: none; }
 
     /* ─── ABOUT ─── */
     .about-section { background: var(--bg); }
@@ -1113,11 +906,8 @@
       .hero-stats > div { flex: 0 0 33.333%; padding-right: 12px; }
       .stat-number { font-size: 24px; }
       .stat-label { font-size: 11px; }
-      .ai-inner { grid-template-columns: 1fr; }
       .services-header { grid-template-columns: 1fr; gap: 24px; }
-      .services-grid { grid-template-columns: 1fr; }
-      .certs-grid { grid-template-columns: repeat(2, 1fr); }
-      .caps-inner { grid-template-columns: repeat(2, 1fr); }
+      .services-grid, .services-grid.services-grid-3 { grid-template-columns: 1fr; }
       .about-inner { grid-template-columns: 1fr; }
       .contact-inner { grid-template-columns: 1fr; }
       .form-row { grid-template-columns: 1fr; }
@@ -1144,14 +934,12 @@
   <button class="menu-close" id="menuCloseBtn" aria-label="Close menu">
     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
   </button>
-  <a href="#services" data-i18n="nav.services">Capabilities</a>
-  <a href="#ai" data-i18n="nav.ai">AI-Powered</a>
+  <a href="#services" data-i18n="nav.how">How we work</a>
+  <a href="#work" data-i18n="nav.work">Work</a>
   <a href="#about" data-i18n="nav.about">About</a>
-  <a href="#certs" data-i18n="nav.certs">Certifications</a>
-  <a href="/services">Services</a>
-  <a href="/blog/">Notes</a>
-  <a href="/apps/">Apps</a>
-  <a href="/contact" class="mobile-cta" data-i18n="nav.cta">Get in touch</a>
+  <a href="/services" data-i18n="nav.services">Services</a>
+  <a href="/blog/" data-i18n="nav.notes">Notes</a>
+  <a href="#contact" class="mobile-cta" data-i18n="nav.cta">Get in touch</a>
   <div class="mobile-lang">
     <button class="lang-btn active" data-lang="en">EN</button>
     <button class="lang-btn" data-lang="hr">HR</button>
@@ -1162,14 +950,12 @@
 <nav id="nav">
   <a href="#" class="nav-logo">CO<span class="logo-dot">.</span>DIGIT</a>
   <ul class="nav-links">
-    <li><a href="#services" data-i18n="nav.services">Capabilities</a></li>
-    <li><a href="#ai" data-i18n="nav.ai">AI-Powered</a></li>
+    <li><a href="#services" data-i18n="nav.how">How we work</a></li>
+    <li><a href="#work" data-i18n="nav.work">Work</a></li>
     <li><a href="#about" data-i18n="nav.about">About</a></li>
-    <li><a href="#certs" data-i18n="nav.certs">Certifications</a></li>
-    <li><a href="/services">Services</a></li>
-    <li><a href="/blog/">Notes</a></li>
-    <li><a href="/apps/">Apps</a></li>
-    <li><a href="/contact" class="nav-cta" data-i18n="nav.cta">Get in touch</a></li>
+    <li><a href="/services" data-i18n="nav.services">Services</a></li>
+    <li><a href="/blog/" data-i18n="nav.notes">Notes</a></li>
+    <li><a href="#contact" class="nav-cta" data-i18n="nav.cta">Get in touch</a></li>
   </ul>
   <div class="lang-switcher">
     <button class="lang-btn active" data-lang="en">EN</button>
@@ -1186,39 +972,16 @@
 <section class="hero" id="home">
   <div class="hero-content">
     <h1 data-i18n-html="hero.h1">
-      Web, mobile and<br/>
-      Mac apps for<br/>
-      <em>US &amp; UK</em> teams&nbsp;—<br/>
+      Senior engineers<br/>
+      for <em>your</em> team,<br/>
       on your clock.
     </h1>
     <p class="hero-sub" data-i18n="hero.sub">
-      Senior engineers with 15+ years of shipped production software, plus AI integration done properly — at European rates. We ship our own Mac apps: download them and judge the code before you hire us.
+      Full-stack developers with 15+ years of production experience in Python, TypeScript, React and AWS. We work inside your codebase, your standups and your business hours — from Zagreb, Croatia.
     </p>
     <div class="hero-actions">
-      <a href="/contact" class="btn btn-primary" data-i18n="hero.cta1">Start a project →</a>
-      <a href="#services" class="btn btn-outline" data-i18n="hero.cta2">Our services</a>
-    </div>
-    <div class="hero-stats">
-      <div>
-        <div class="stat-number">15+</div>
-        <div class="stat-label" data-i18n="hero.stat1">Years of experience</div>
-      </div>
-      <div>
-        <div class="stat-number">100+</div>
-        <div class="stat-label" data-i18n="hero.stat2">Projects delivered</div>
-      </div>
-      <div>
-        <div class="stat-number">25+</div>
-        <div class="stat-label" data-i18n="hero.stat3">Happy clients</div>
-      </div>
-      <div>
-        <div class="stat-number">12+</div>
-        <div class="stat-label" data-i18n="hero.stat4">Certifications</div>
-      </div>
-      <div>
-        <div class="stat-number">5×</div>
-        <div class="stat-label" data-i18n="hero.stat5">Faster with AI</div>
-      </div>
+      <a href="#contact" class="btn btn-primary" data-i18n="hero.cta1">Book a call →</a>
+      <a href="#services" class="btn btn-outline" data-i18n="hero.cta2">How we work</a>
     </div>
   </div>
 
@@ -1241,24 +1004,6 @@
     </div>
   </div>
 </section>
-
-<!-- TRUST BAND -->
-<div class="clients-section" style="padding-top:40px; padding-bottom:40px;">
-  <div class="trust-band">
-    <div class="trust-item">
-      <div class="trust-item-title" data-i18n="trust.1t">We work your hours</div>
-      <div class="trust-item-sub" data-i18n-html="trust.1s">Full-time inside your business hours — US, UK, or EU. Real-time collaboration through your workday, not next-day email. <a href="/services/nearshore-software-development" style="color:var(--text);">How our nearshore setup works →</a></div>
-    </div>
-    <div class="trust-item">
-      <div class="trust-item-title" data-i18n="trust.2t">Billed in USD</div>
-      <div class="trust-item-sub" data-i18n="trust.2s">Pay by card or US bank transfer (ACH). Senior EU talent at a fraction of US agency rates.</div>
-    </div>
-    <div class="trust-item">
-      <div class="trust-item-title" data-i18n="trust.3t">NDA standard</div>
-      <div class="trust-item-sub" data-i18n="trust.3s">Your code and IP are yours from day one. We sign your NDA before the first call.</div>
-    </div>
-  </div>
-</div>
 
 <!-- CLIENTS -->
 <div class="clients-section">
@@ -1285,40 +1030,6 @@
   </div>
 </div>
 
-<!-- PROOF: OUR OWN APPS -->
-<section class="reveal" id="proof">
-  <div class="section-label" data-i18n="proof.label">Proof, not promises</div>
-  <div class="divider"></div>
-  <h2 data-i18n="proof.h2">We ship our own software.</h2>
-  <p class="section-desc" data-i18n="proof.desc">Most agencies show you mockups. We ship production Mac apps under our own name — download any of them, run them, and judge our engineering before you spend a cent.</p>
-  <div class="proof-grid">
-    <a class="proof-card" href="/apps/activitybar">
-      <h3>ActivityBar</h3>
-      <p data-i18n="proof.a1">Live CPU, RAM and SSD usage in the macOS menu bar. Around 45 MB of RAM, zero bloat.</p>
-    </a>
-    <a class="proof-card" href="/apps/libro">
-      <h3>libro</h3>
-      <p data-i18n="proof.a2">Local accounting that AI-parses invoices and matches payments — entirely on your machine. No SaaS.</p>
-    </a>
-    <a class="proof-card" href="/apps/native-browser">
-      <h3>Native Browser</h3>
-      <p data-i18n="proof.a3">A lightweight, privacy-first browser built natively for Apple Silicon.</p>
-    </a>
-    <a class="proof-card" href="/apps/hideicons">
-      <h3>Hide Icons</h3>
-      <p data-i18n="proof.a4">Hide your menu bar icons with one click. No private APIs, no Accessibility permission.</p>
-    </a>
-    <a class="proof-card" href="/apps/dockguard">
-      <h3>DockGuard</h3>
-      <p data-i18n="proof.a5">Lock your macOS Dock so it never moves, resizes, or rearranges again.</p>
-    </a>
-    <a class="proof-card" href="/apps/stayawake">
-      <h3>StayAwake</h3>
-      <p data-i18n="proof.a6">Keep your Mac awake when you need it. One click in the menu bar.</p>
-    </a>
-  </div>
-  <p class="proof-note" data-i18n-html="proof.note">Every app is Developer ID-signed and notarized by Apple, so it opens with no warnings. Several are <a href="/apps/">free and open source</a> — read our Swift before you hire us.</p>
-</section>
 
 <!-- TESTIMONIALS -->
 <section class="testimonials-section reveal" id="testimonials">
@@ -1363,192 +1074,89 @@
   </div>
 </section>
 
-<!-- AI SECTION -->
-<section class="ai-section reveal" id="ai">
-  <div class="ai-inner">
-    <div>
-      <div class="ai-tag">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
-        <span data-i18n="ai.tag">AI-Powered Development</span>
-      </div>
-      <h2 data-i18n-html="ai.h2">We move <em>5× faster</em><br/>because we use AI.<br/>You pay less for more.</h2>
-      <p class="section-desc" style="margin-top: 16px;" data-i18n="ai.desc">
-        While others are still copy-pasting Stack Overflow, we've integrated AI into every layer of our workflow — from design ideation to code generation, testing, and SEO. The result? Higher quality, shorter timelines, and better pricing.
-      </p>
-      <div class="ai-benefits">
-        <div class="ai-benefit">
-          <div class="ai-benefit-accent"></div>
-          <div class="ai-benefit-text">
-            <strong data-i18n="ai.b1.title">Drastically shorter delivery times</strong>
-            <p data-i18n="ai.b1.desc">AI handles the repetitive heavy-lifting — boilerplate, documentation, test generation — so our engineers focus on architecture and strategy that actually moves the needle.</p>
-          </div>
-        </div>
-        <div class="ai-benefit">
-          <div class="ai-benefit-accent"></div>
-          <div class="ai-benefit-text">
-            <strong data-i18n="ai.b2.title">Higher quality, fewer bugs</strong>
-            <p data-i18n="ai.b2.desc">AI-assisted code review and automated testing catch issues before they reach production. Every line of code is reviewed twice — once by us, once by the machine.</p>
-          </div>
-        </div>
-        <div class="ai-benefit">
-          <div class="ai-benefit-accent"></div>
-          <div class="ai-benefit-text">
-            <strong data-i18n="ai.b3.title">Better pricing for you</strong>
-            <p data-i18n="ai.b3.desc">Efficiency gains translate directly to cost savings we pass on to you. You get enterprise-grade output at a competitive price — without cutting corners.</p>
-          </div>
-        </div>
-        <div class="ai-benefit">
-          <div class="ai-benefit-accent"></div>
-          <div class="ai-benefit-text">
-            <strong data-i18n="ai.b4.title">AI-driven SEO & content strategy</strong>
-            <p data-i18n="ai.b4.desc">We use AI to analyze competitors, find keyword gaps, and craft content strategies that rank — turning your website into an actual revenue channel.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div>
-      <div class="ai-terminal">
-        <div class="ai-terminal-bar">
-          <div class="dot dot-r"></div>
-          <div class="dot dot-y"></div>
-          <div class="dot dot-g"></div>
-          <span class="terminal-title">codigit-ai-workflow.sh</span>
-        </div>
-        <div class="ai-terminal-body">
-          <span class="t-line t-comment"># Co Digit AI Workflow — Project kickoff</span>
-          <span class="t-line"> </span>
-          <span class="t-line"><span class="t-prompt">$</span> <span class="t-white">analyze_client_brief --input="brief.pdf"</span></span>
-          <span class="t-line t-output">✓ Extracted 23 requirements</span>
-          <span class="t-line t-output">✓ Identified 4 competitor gaps</span>
-          <span class="t-line t-output">✓ Generated tech stack recommendation</span>
-          <span class="t-line"> </span>
-          <span class="t-line"><span class="t-prompt">$</span> <span class="t-white">generate_wireframes --pages=8</span></span>
-          <span class="t-line t-output">✓ Wireframes ready in 12 minutes</span>
-          <span class="t-line t-comment">  # (Traditional: 2–3 days)</span>
-          <span class="t-line"> </span>
-          <span class="t-line"><span class="t-prompt">$</span> <span class="t-white">scaffold_project --framework=next</span></span>
-          <span class="t-line t-output">✓ Boilerplate generated</span>
-          <span class="t-line t-output">✓ 847 lines of config automated</span>
-          <span class="t-line"> </span>
-          <span class="t-line"><span class="t-prompt">$</span> <span class="t-white">run_seo_audit --competitor-analysis</span></span>
-          <span class="t-line t-output">✓ 156 keywords identified</span>
-          <span class="t-line t-output">✓ On-page SEO plan generated</span>
-          <span class="t-line"> </span>
-          <span class="t-line"><span class="t-prompt">$</span> <span class="t-white">deploy --env=production</span></span>
-          <span class="t-line t-output">✓ <span class="t-accent">Project delivered on time, under budget</span></span>
-          <span class="t-line"> </span>
-          <span class="t-line"><span class="t-prompt">$</span> <span class="cursor"></span></span>
-        </div>
-      </div>
-      <div class="ai-metrics">
-        <div class="ai-metric">
-          <div class="ai-metric-val">5×</div>
-          <div class="ai-metric-lbl" data-i18n="ai.m1">Faster delivery</div>
-        </div>
-        <div class="ai-metric">
-          <div class="ai-metric-val">40%</div>
-          <div class="ai-metric-lbl" data-i18n="ai.m2">Lower cost</div>
-        </div>
-        <div class="ai-metric">
-          <div class="ai-metric-val">↓60%</div>
-          <div class="ai-metric-lbl" data-i18n="ai.m3">Fewer bugs</div>
-        </div>
-        <div class="ai-metric">
-          <div class="ai-metric-val">↑2×</div>
-          <div class="ai-metric-lbl" data-i18n="ai.m4">SEO results</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
 
-<!-- SERVICES -->
+<!-- HOW WE WORK -->
 <section class="services-section reveal" id="services">
   <div class="services-header">
     <div>
-      <div class="section-label" data-i18n="svc.label">What we do</div>
+      <div class="section-label" data-i18n="svc.label">How we work</div>
       <div class="divider"></div>
-      <h2 data-i18n="svc.h2">Services built around your growth</h2>
+      <h2 data-i18n="svc.h2">Three ways to work with us</h2>
     </div>
     <p class="section-desc" data-i18n="svc.desc">
-      Four ways we plug into your business — from a full website build to ongoing SEO and senior technical guidance. Tell us where you are; we take it from there.
+      Most clients start with one senior engineer in their team and keep working with us for years. If you want a second opinion first, start with a call.
     </p>
   </div>
-  <div class="services-grid">
+  <div class="services-grid services-grid-3">
     <div class="service-card">
       <div class="service-number">01</div>
-      <h3 data-i18n="svc.1.title">Web, Mobile & Desktop Apps</h3>
-      <p data-i18n="svc.1.desc">Websites, mobile apps, and native desktop software — built to move the metrics that matter: conversions, retention, and revenue. One senior team across every platform you ship on.</p>
+      <h3 data-i18n="svc.1.title">A senior engineer in your team</h3>
+      <p data-i18n="svc.1.desc">A full-time developer who joins your standups, your repository and your code review, and works your hours. Billed monthly in USD or EUR.</p>
       <div class="service-tags">
-        <span class="service-tag">React / Next.js</span>
-        <a class="service-tag" href="/services/react-native-development" style="text-decoration:none;">React Native</a>
-        <span class="service-tag">iOS / Android</span>
-        <a class="service-tag" href="/services/macos-app-development" style="text-decoration:none;">macOS Desktop</a>
-        <span class="service-tag">WordPress</span>
-        <span class="service-tag">Shopify</span>
+        <a class="service-tag" href="/services/nearshore-software-development" style="text-decoration:none;" data-i18n="svc.1.link">How it works →</a>
       </div>
     </div>
     <div class="service-card">
       <div class="service-number">02</div>
-      <h3 data-i18n="svc.2.title">Digital Transformation</h3>
-      <p data-i18n="svc.2.desc">You've built an amazing brand — your digital presence should reflect that and take it to the next level. Every element will align perfectly with your brand voice and business objectives.</p>
+      <h3 data-i18n="svc.2.title">A product built end to end</h3>
+      <p data-i18n="svc.2.desc">A web or mobile product taken from the first architecture decision to production. The code lives in your repository from day one, and the handover is documented.</p>
       <div class="service-tags">
-        <a class="service-tag" href="/services/ai-integration" style="text-decoration:none;">AI Integration</a>
-        <span class="service-tag">Process Automation</span>
-        <span class="service-tag">CMS Integration</span>
-        <span class="service-tag">API Development</span>
-        <span class="service-tag">Cloud Migration</span>
+        <a class="service-tag" href="/services" style="text-decoration:none;" data-i18n="svc.2.link">Custom builds from $20,000 →</a>
       </div>
     </div>
     <div class="service-card">
       <div class="service-number">03</div>
-      <h3 data-i18n="svc.3.title">Search Engine Optimization</h3>
-      <p data-i18n="svc.3.desc">Data-driven SEO strategies that turn your website into an organic revenue channel. We handle everything from technical audits to content strategy and link building.</p>
+      <h3 data-i18n="svc.3.title">Technical advice before you commit</h3>
+      <p data-i18n="svc.3.desc">A 40-minute strategy session or a written project roadmap when you need an outside view on architecture, stack, timeline or budget.</p>
       <div class="service-tags">
-        <span class="service-tag">Technical SEO</span>
-        <span class="service-tag">Keyword Research</span>
-        <span class="service-tag">On-Page SEO</span>
-        <span class="service-tag">Competitor Analysis</span>
-      </div>
-    </div>
-    <div class="service-card">
-      <div class="service-number">04</div>
-      <h3 data-i18n="svc.4.title">Strategy & Consulting</h3>
-      <p data-i18n="svc.4.desc">At whichever point in the project you are, we can contribute. Designing, developing, or consulting — we keep you moving forward and help you make the right decisions faster.</p>
-      <div class="service-tags">
-        <span class="service-tag">UX Research</span>
-        <span class="service-tag">Brand Strategy</span>
-        <span class="service-tag">Growth Consulting</span>
-        <span class="service-tag">Tech Audits</span>
+        <a class="service-tag" href="/services" style="text-decoration:none;" data-i18n="svc.3.link">Sessions from $349 →</a>
       </div>
     </div>
   </div>
 </section>
 
-<!-- CERTIFICATIONS -->
-<section class="certs-section reveal" id="certs">
-  <div class="section-label" data-i18n="certs.label">Credentials</div>
+<!-- TRUST BAND -->
+<div class="clients-section" style="padding-top:40px; padding-bottom:40px;">
+  <div class="trust-band">
+    <div class="trust-item">
+      <div class="trust-item-title" data-i18n="trust.1t">We work your hours</div>
+      <div class="trust-item-sub" data-i18n-html="trust.1s">Full-time inside your business hours — US, UK, or EU. Real-time collaboration through your workday, not next-day email. <a href="/services/nearshore-software-development" style="color:var(--text);">How our nearshore setup works →</a></div>
+    </div>
+    <div class="trust-item">
+      <div class="trust-item-title" data-i18n="trust.2t">Billed in USD</div>
+      <div class="trust-item-sub" data-i18n="trust.2s">Pay by card or US bank transfer (ACH). Senior EU talent at a fraction of US agency rates.</div>
+    </div>
+    <div class="trust-item">
+      <div class="trust-item-title" data-i18n="trust.3t">NDA standard</div>
+      <div class="trust-item-sub" data-i18n="trust.3s">Your code and IP are yours from day one. We sign your NDA before the first call.</div>
+    </div>
+  </div>
+</div>
+
+<!-- SELECTED WORK -->
+<section class="reveal" id="work">
+  <div class="section-label" data-i18n="work.label">Selected work</div>
   <div class="divider"></div>
-  <h2 data-i18n="certs.h2">Our certifications speak for themselves</h2>
-  <p class="section-desc" data-i18n="certs.desc">
-    Every professional on our team has a deep technical background — from hardware to high-level software. Our certifications reflect years of hands-on expertise.
-  </p>
-  <div class="certs-grid">
-    <div class="cert-card">
-      <div class="cert-name">Google UX Design Certificate</div>
-      <div class="cert-issuer">Google / Coursera</div>
+  <h2 data-i18n="work.h2">Recent work, in our clients' words</h2>
+  <p class="section-desc" data-i18n="work.desc">Everything below is taken from what these clients have written about us publicly.</p>
+  <div class="proof-grid">
+    <div class="proof-card">
+      <div class="work-meta">Tommy French Competitions · UK</div>
+      <h3 data-i18n="work.1.title">Frontend migration and growth tooling for a payments platform</h3>
+      <p data-i18n="work.1.desc">Moved core customer journeys, checkout included, from Django templates to an Astro frontend backed by FastAPI. Built the base of the A/B testing framework, funnel tracking, voucher features and CRM integrations.</p>
+      <div class="service-tags"><span class="service-tag">Python</span><span class="service-tag">FastAPI</span><span class="service-tag">Astro</span><span class="service-tag">TypeScript</span><span class="service-tag">AWS</span></div>
     </div>
-    <div class="cert-card">
-      <div class="cert-name">Google Data Analytics Certificate</div>
-      <div class="cert-issuer">Google / Coursera</div>
+    <div class="proof-card">
+      <div class="work-meta">Game Lounge</div>
+      <h3 data-i18n="work.2.title">Full-stack WordPress inside the development team</h3>
+      <p data-i18n="work.2.desc">Worked as a full-stack WordPress developer in Game Lounge's development team, reporting to their Head of Development.</p>
+      <div class="service-tags"><span class="service-tag">WordPress</span><span class="service-tag">PHP</span><span class="service-tag">JavaScript</span></div>
     </div>
-    <div class="cert-card">
-      <div class="cert-name">SEMrush Academy Certified</div>
-      <div class="cert-issuer">SEMrush</div>
-    </div>
-    <div class="cert-card">
-      <div class="cert-name">Shopify Partner</div>
-      <div class="cert-issuer">Shopify</div>
+    <div class="proof-card">
+      <div class="work-meta">Mount Media Online · UK</div>
+      <h3 data-i18n="work.3.title">Four years of looking after every site</h3>
+      <p data-i18n="work.3.desc">Design, hosting, SSL, SEO and backups for their WordPress sites, handled by one team for more than four years.</p>
+      <div class="service-tags"><span class="service-tag">WordPress</span><span class="service-tag">Hosting</span><span class="service-tag">SEO</span></div>
     </div>
   </div>
 </section>
@@ -1556,36 +1164,16 @@
 <!-- ABOUT -->
 <section class="about-section reveal" id="about">
   <div class="about-inner">
-    <div>
-      <div class="section-label" data-i18n="about.label">About Co Digit</div>
-      <div class="divider"></div>
-      <h2 data-i18n="about.h2">No style over substance — we deliver both.</h2>
-      <p class="section-desc" style="max-width: 100%; margin-top: 16px;" data-i18n="about.p1">
-        We bring together form and function to create something that looks great and performs even better. Every single professional on our team has a deep tech background — going all the way back to hardware and microcontrollers. That puts us way above the industry baseline.
-      </p>
-      <p class="section-desc" style="max-width: 100%; margin-top: 16px;" data-i18n="about.p2">
-        We also believe in the transfer of knowledge and have actively participated in guest lecturing — from high schools to universities. That experience taught us how to approach each client clearly and cut through technical complexity.
-      </p>
-      <p class="section-desc" style="max-width: 100%; margin-top: 16px;" data-i18n="about.founder">Co Digit is led by Marino Glazar, a senior software engineer with more than 15 years of experience shipping web, mobile and native applications.</p>
-      <p style="margin-top:12px;"><a href="https://github.com/marino143" class="text-link" target="_blank" rel="me noopener" style="color:var(--accent-text); font-size:14px; font-weight:600;">Marino Glazar on GitHub →</a></p>
-      <div class="about-points">
-        <div class="about-point" data-i18n="about.pt1">Grow your digital business</div>
-        <div class="about-point" data-i18n="about.pt2">Strategy development & consulting</div>
-        <div class="about-point" data-i18n="about.pt3">Connect to more online customers</div>
-        <div class="about-point" data-i18n="about.pt4">Continuous support, long-term partnership</div>
-        <div class="about-point" data-i18n="about.pt5">AI-accelerated delivery on every project</div>
-      </div>
+    <div class="section-label" data-i18n="about.label">About Co Digit</div>
+    <div class="divider"></div>
+    <h2 data-i18n="about.h2">A small senior team, led by an engineer.</h2>
+    <p class="section-desc" style="max-width: 100%; margin-top: 16px;" data-i18n="about.founder">Co Digit is a software company from Zagreb, Croatia, led by Marino Glazar, a senior software engineer with more than 15 years of shipping web, mobile and native applications.</p>
+    <p class="section-desc" style="max-width: 100%; margin-top: 16px;" data-i18n="about.p1">We stay small on purpose: you talk to the people who write your code. Our background goes down to hardware and microcontrollers, and we have guest-lectured at high schools and universities, so we explain technical trade-offs in plain language.</p>
+    <p class="section-desc" style="max-width: 100%; margin-top: 16px;" data-i18n-html="about.p2">We use AI tools every day for code review, tests and documentation, and we build <a href="/services/ai-integration" style="color:var(--text);">AI features into client products</a>. A person reviews every change before it ships.</p>
+    <div class="service-tags" style="margin-top:28px;">
+      <span class="service-tag">Python</span><span class="service-tag">Django</span><span class="service-tag">FastAPI</span><span class="service-tag">TypeScript</span><span class="service-tag">React / Next.js</span><span class="service-tag">Astro</span><span class="service-tag">React Native</span><span class="service-tag">Swift</span><span class="service-tag">PostgreSQL</span><span class="service-tag">AWS</span><span class="service-tag">WordPress</span>
     </div>
-  </div>
-</section>
-
-<!-- MANIFESTO -->
-<section class="reveal" style="padding-top:72px; padding-bottom:72px;">
-  <div style="max-width:980px; margin:0 auto; padding:38px; border:1px solid var(--border); border-radius:16px; background:var(--bg2);">
-    <div class="section-label">What we believe</div>
-    <h2 style="font-size:clamp(32px,4vw,52px); line-height:1.08; margin:14px 0 18px;">Keep Moving Forward.</h2>
-    <p class="section-desc" style="max-width:760px; margin:0 0 24px;">Experience isn't knowing all the answers. It's having enough battles behind you to know what to do when you don't have one.</p>
-    <a href="/manifesto" class="text-link" style="color:var(--accent-text); font-size:14px; font-weight:700; text-decoration:none;">Read our manifesto →</a>
+    <p style="margin-top:24px;"><a href="https://github.com/marino143" class="text-link" target="_blank" rel="me noopener" style="color:var(--accent-text); font-size:14px; font-weight:600;">Marino Glazar on GitHub →</a></p>
   </div>
 </section>
 
@@ -1594,8 +1182,8 @@
   <div class="contact-cta-inner">
     <div class="contact-copy">
       <div class="section-label" data-i18n="contact.label">Get in touch</div>
-      <h2 data-i18n="contact.h2">Let's build something great together.</h2>
-      <p data-i18n="contact.p">You know about us. Now let's talk about you. If you have a project in mind or are simply interested in finding out more, get in touch and let's get things moving.</p>
+      <h2 data-i18n="contact.h2">Tell us what you need.</h2>
+      <p data-i18n="contact.p">A few lines are enough: what you are building, your stack and your timeline if you know it. We will tell you honestly whether we are a good fit.</p>
       <p class="contact-reply" data-i18n="contact.reply">Expect a personal reply within one business day.</p>
       <a class="contact-detail-link" href="/contact" data-i18n="contact.full">Need more details? Open the full contact page</a>
     </div>
@@ -1618,12 +1206,11 @@
         <label class="sr-only" for="home-service" data-i18n="contact.select">What are you interested in?</label>
         <select name="service" id="home-service">
           <option value="" selected data-i18n="contact.select">What are you interested in? (optional)</option>
-          <option value="web-development" data-i18n="contact.opt1">Web design &amp; development</option>
-          <option value="strategy-consulting" data-i18n="contact.opt2">Strategy &amp; consulting</option>
-          <option value="seo" data-i18n="contact.opt3">Search Engine Optimization</option>
-          <option value="digital-transformation" data-i18n="contact.opt4">Digital transformation</option>
-          <option value="ai-solutions" data-i18n="contact.opt5">AI-powered solutions</option>
-          <option value="other" data-i18n="contact.opt6">Other</option>
+          <option value="dedicated-engineer" data-i18n="contact.opt1">A senior engineer in my team</option>
+          <option value="product-build" data-i18n="contact.opt2">A product built for us</option>
+          <option value="technical-advice" data-i18n="contact.opt3">Technical advice or a second opinion</option>
+          <option value="ai-solutions" data-i18n="contact.opt4">AI features in our product</option>
+          <option value="other" data-i18n="contact.opt5">Something else</option>
         </select>
         <label class="sr-only" for="home-message" data-i18n="contact.message">Tell us about your project *</label>
         <textarea name="message" id="home-message" minlength="20" maxlength="5000" data-i18n-placeholder="contact.message" placeholder="Tell us about your project *" required></textarea>
@@ -1644,8 +1231,8 @@
   <div class="footer-logo">CO<span class="logo-dot">.</span>DIGIT</div>
   <p data-i18n="footer.copy">© 2026 Co Digit d.o.o. · Zagreb, Croatia</p>
   <div class="footer-links">
-    <a href="#services" data-i18n="footer.services">Capabilities</a>
-    <a href="#ai" data-i18n="footer.ai">AI</a>
+    <a href="#services" data-i18n="footer.services">How we work</a>
+    <a href="/services" data-i18n="footer.svcpage">Services</a>
     <a href="#about" data-i18n="footer.about">About</a>
     <a href="/manifesto">Manifesto</a>
     <a href="/blog/">Notes</a>
@@ -1660,105 +1247,71 @@
   // ─── i18n ───
   const translations = {
     en: {
-      'nav.services':'Capabilities','nav.ai':'AI-Powered','nav.about':'About','nav.certs':'Certifications','nav.cta':'Get in touch',
-      'hero.h1':'Web, mobile and<br/>Mac apps for<br/><em>US &amp; UK</em> teams&nbsp;—<br/>on your clock.',
-      'hero.sub':'Senior engineers with 15+ years of shipped production software, plus AI integration done properly — at European rates. We ship our own Mac apps: download them and judge the code before you hire us.',
+      'nav.how':'How we work','nav.work':'Work','nav.about':'About','nav.services':'Services','nav.notes':'Notes','nav.cta':'Get in touch',
+      'hero.h1':'Senior engineers<br/>for <em>your</em> team,<br/>on your clock.',
+      'hero.sub':'Full-stack developers with 15+ years of production experience in Python, TypeScript, React and AWS. We work inside your codebase, your standups and your business hours — from Zagreb, Croatia.',
       'clock.label':'Online in your hours','clock.note':'Full-time overlap with your workday — real-time collaboration, every business day.',
-      'hero.cta1':'Start a project →','hero.cta2':'Our services',
-      'hero.stat1':'Years of experience','hero.stat2':'Projects delivered','hero.stat3':'Happy clients','hero.stat4':'Certifications','hero.stat5':'Faster with AI',
+      'hero.cta1':'Book a call →','hero.cta2':'How we work',
       'clients.label':'Trusted by companies across the US, UK and EU',
       'trust.1t':'We work your hours','trust.1s':'Full-time inside your business hours — US, UK, or EU. Real-time collaboration through your workday, not next-day email. <a href="/services/nearshore-software-development" style="color:var(--text);">How our nearshore setup works →</a>',
       'trust.2t':'Billed in USD','trust.2s':'Pay by card or US bank transfer (ACH). Senior EU talent at a fraction of US agency rates.',
       'trust.3t':'NDA standard','trust.3s':'Your code and IP are yours from day one. We sign your NDA before the first call.',
-      'proof.label':'Proof, not promises','proof.h2':'We ship our own software.','proof.desc':'Most agencies show you mockups. We ship production Mac apps under our own name — download any of them, run them, and judge our engineering before you spend a cent.',
-      'proof.a1':'Live CPU, RAM and SSD usage in the macOS menu bar. Around 45 MB of RAM, zero bloat.',
-      'proof.a2':'Local accounting that AI-parses invoices and matches payments — entirely on your machine. No SaaS.',
-      'proof.a3':'A lightweight, privacy-first browser built natively for Apple Silicon.',
-      'proof.a4':'Hide your menu bar icons with one click. No private APIs, no Accessibility permission.',
-      'proof.a5':'Lock your macOS Dock so it never moves, resizes, or rearranges again.',
-      'proof.a6':'Keep your Mac awake when you need it. One click in the menu bar.',
-      'proof.note':'Every app is Developer ID-signed and notarized by Apple, so it opens with no warnings. Several are <a href="/apps/">free and open source</a> — read our Swift before you hire us.',
       'testi.label':'Client references','testi.h2':'What clients say about working with us','testi.desc':'Every quote below is taken word for word from a signed reference letter or a LinkedIn recommendation. Several of these relationships have run four and five years.',
-      'ai.tag':'AI-Powered Development',
-      'ai.h2':'We move <em>5× faster</em><br/>because we use AI.<br/>You pay less for more.',
-      'ai.desc':"While others are still copy-pasting Stack Overflow, we've integrated AI into every layer of our workflow — from design ideation to code generation, testing, and SEO. The result? Higher quality, shorter timelines, and better pricing.",
-      'ai.b1.title':'Drastically shorter delivery times','ai.b1.desc':'AI handles the repetitive heavy-lifting — boilerplate, documentation, test generation — so our engineers focus on architecture and strategy that actually moves the needle.',
-      'ai.b2.title':'Higher quality, fewer bugs','ai.b2.desc':'AI-assisted code review and automated testing catch issues before they reach production. Every line of code is reviewed twice — once by us, once by the machine.',
-      'ai.b3.title':'Better pricing for you','ai.b3.desc':'Efficiency gains translate directly to cost savings we pass on to you. You get enterprise-grade output at a competitive price — without cutting corners.',
-      'ai.b4.title':'AI-driven SEO & content strategy','ai.b4.desc':'We use AI to analyze competitors, find keyword gaps, and craft content strategies that rank — turning your website into an actual revenue channel.',
-      'ai.m1':'Faster delivery','ai.m2':'Lower cost','ai.m3':'Fewer bugs','ai.m4':'SEO results',
-      'svc.label':'What we do','svc.h2':'Services built around your growth','svc.desc':'Four ways we plug into your business — from a full website build to ongoing SEO and senior technical guidance. Tell us where you are; we take it from there.',
-      'svc.1.title':'Web, Mobile & Desktop Apps','svc.1.desc':'Websites, mobile apps, and native desktop software — built to move the metrics that matter: conversions, retention, and revenue. One senior team across every platform you ship on.',
-      'svc.2.title':'Digital Transformation','svc.2.desc':"You've built an amazing brand — your digital presence should reflect that and take it to the next level. Every element will align perfectly with your brand voice and business objectives.",
-      'svc.3.title':'Search Engine Optimization','svc.3.desc':'Data-driven SEO strategies that turn your website into an organic revenue channel. We handle everything from technical audits to content strategy and link building.',
-      'svc.4.title':'Strategy & Consulting','svc.4.desc':'At whichever point in the project you are, we can contribute. Designing, developing, or consulting — we keep you moving forward and help you make the right decisions faster.',
-      'caps.label':'Our stack','caps.h2':'Full-stack capabilities',
-      'certs.label':'Credentials','certs.h2':'Our certifications speak for themselves','certs.desc':'Every professional on our team has a deep technical background — from hardware to high-level software. Our certifications reflect years of hands-on expertise.',
-      'about.label':'About Co Digit','about.h2':'No style over substance — we deliver both.',
-      'about.p1':"We bring together form and function to create something that looks great and performs even better. Every single professional on our team has a deep tech background — going all the way back to hardware and microcontrollers. That puts us way above the industry baseline.",
-      'about.p2':'We also believe in the transfer of knowledge and have actively participated in guest lecturing — from high schools to universities. That experience taught us how to approach each client clearly and cut through technical complexity.',
-      'about.founder':'Co Digit is led by Marino Glazar, a senior software engineer with more than 15 years of experience shipping web, mobile and native applications.',
-      'about.pt1':'Grow your digital business','about.pt2':'Strategy development & consulting','about.pt3':'Connect to more online customers','about.pt4':'Continuous support, long-term partnership','about.pt5':'AI-accelerated delivery on every project',
-      'contact.label':'Get in touch','contact.h2':"Let's build something great together.",'contact.p':"You know about us. Now let's talk about you. If you have a project in mind or are simply interested in finding out more, get in touch and let's get things moving.",
+      'svc.label':'How we work','svc.h2':'Three ways to work with us','svc.desc':'Most clients start with one senior engineer in their team and keep working with us for years. If you want a second opinion first, start with a call.',
+      'svc.1.title':'A senior engineer in your team','svc.1.desc':'A full-time developer who joins your standups, your repository and your code review, and works your hours. Billed monthly in USD or EUR.','svc.1.link':'How it works →',
+      'svc.2.title':'A product built end to end','svc.2.desc':'A web or mobile product taken from the first architecture decision to production. The code lives in your repository from day one, and the handover is documented.','svc.2.link':'Custom builds from $20,000 →',
+      'svc.3.title':'Technical advice before you commit','svc.3.desc':'A 40-minute strategy session or a written project roadmap when you need an outside view on architecture, stack, timeline or budget.','svc.3.link':'Sessions from $349 →',
+      'work.label':'Selected work','work.h2':"Recent work, in our clients' words",'work.desc':'Everything below is taken from what these clients have written about us publicly.',
+      'work.1.title':'Frontend migration and growth tooling for a payments platform','work.1.desc':'Moved core customer journeys, checkout included, from Django templates to an Astro frontend backed by FastAPI. Built the base of the A/B testing framework, funnel tracking, voucher features and CRM integrations.',
+      'work.2.title':'Full-stack WordPress inside the development team','work.2.desc':"Worked as a full-stack WordPress developer in Game Lounge's development team, reporting to their Head of Development.",
+      'work.3.title':'Four years of looking after every site','work.3.desc':'Design, hosting, SSL, SEO and backups for their WordPress sites, handled by one team for more than four years.',
+      'about.label':'About Co Digit','about.h2':'A small senior team, led by an engineer.',
+      'about.founder':'Co Digit is a software company from Zagreb, Croatia, led by Marino Glazar, a senior software engineer with more than 15 years of shipping web, mobile and native applications.',
+      'about.p1':'We stay small on purpose: you talk to the people who write your code. Our background goes down to hardware and microcontrollers, and we have guest-lectured at high schools and universities, so we explain technical trade-offs in plain language.',
+      'about.p2':'We use AI tools every day for code review, tests and documentation, and we build <a href="/services/ai-integration" style="color:var(--text);">AI features into client products</a>. A person reviews every change before it ships.',
+      'contact.label':'Get in touch','contact.h2':'Tell us what you need.','contact.p':'A few lines are enough: what you are building, your stack and your timeline if you know it. We will tell you honestly whether we are a good fit.',
       'contact.address':'Address','contact.company':'Company','contact.website':'Website',
       'contact.name':'Name *','contact.companyField':'Company','contact.email':'Email *',
       'contact.select':'— What are you interested in? —',
-      'contact.opt1':'Web design & development','contact.opt2':'Strategy & consulting','contact.opt3':'Search Engine Optimization','contact.opt4':'Digital transformation','contact.opt5':'AI-powered solutions','contact.opt6':'Other',
+      'contact.opt1':'A senior engineer in my team','contact.opt2':'A product built for us','contact.opt3':'Technical advice or a second opinion','contact.opt4':'AI features in our product','contact.opt5':'Something else',
       'contact.message':'Tell us about your project *','contact.send':'Send message','contact.sending':'Sending…','contact.success':'Message sent. We will reply shortly.',
       'contact.reply':'Expect a personal reply within one business day.','contact.full':'Need more details? Open the full contact page','contact.privacy':'We use these details only to reply to your enquiry.','contact.error':'Submission failed. Please try again or email marino@codigit.io.',
-      'footer.services':'Capabilities','footer.ai':'AI','footer.about':'About','footer.contact':'Contact','footer.cookies':'Cookie Policy','footer.privacy':'Privacy Policy',
+      'footer.services':'How we work','footer.svcpage':'Services','footer.about':'About','footer.contact':'Contact','footer.cookies':'Cookie Policy','footer.privacy':'Privacy Policy',
       'footer.copy':'© 2026 Co Digit d.o.o. · Zagreb, Croatia',
       'cookie.p':'<span class="cookie-why">We use cookies to improve your experience.</span> <a href="/cookie-policy">Read our cookie policy</a>',
       'cookie.accept':'Accept all','cookie.decline':'Decline',
     },
     hr: {
-      'nav.services':'Mogućnosti','nav.ai':'AI razvoj','nav.about':'O nama','nav.certs':'Certifikati','nav.cta':'Kontaktirajte nas',
-      'hero.h1':'Web, mobilne i<br/>Mac aplikacije<br/>koje <em>donose</em><br/>rezultat.',
-      'hero.sub':'Seniorski inženjeri s 15+ godina isporučenog softvera, uz AI integraciju kakva ima smisla. Vlastite Mac aplikacije možete skinuti i procijeniti našu izradu prije nego nas angažirate.',
+      'nav.how':'Kako radimo','nav.work':'Projekti','nav.about':'O nama','nav.services':'Usluge','nav.notes':'Bilješke','nav.cta':'Javite se',
+      'hero.h1':'Seniorski inženjeri<br/>za <em>vaš</em> tim,<br/>u vašem ritmu.',
+      'hero.sub':'Full-stack developeri s 15+ godina iskustva u produkciji: Python, TypeScript, React i AWS. Radimo u vašem kodu, na vašim standupovima i u vašem radnom vremenu, iz Zagreba.',
       'clock.label':'Online u vašim satima','clock.note':'Puno radno vrijeme preklopljeno s vašim danom — suradnja u stvarnom vremenu, svaki radni dan.',
-      'hero.cta1':'Pokrenimo projekt →','hero.cta2':'Naše usluge',
-      'hero.stat1':'Godina iskustva','hero.stat2':'Isporučenih projekata','hero.stat3':'Zadovoljnih klijenata','hero.stat4':'Certifikata','hero.stat5':'Brže uz AI',
+      'hero.cta1':'Dogovorimo poziv →','hero.cta2':'Kako radimo',
       'clients.label':'Klijenti koji nam vjeruju u SAD-u, UK-u i EU',
       'trust.1t':'Radimo u vašem radnom vremenu','trust.1s':'Puno radno vrijeme unutar vaših radnih sati — SAD, UK ili EU. Suradnja u stvarnom vremenu kroz vaš radni dan, ne sutradan. <a href="/services/nearshore-software-development" style="color:var(--text);">Kako funkcionira naš nearshore model →</a>',
       'trust.2t':'Naplata u USD','trust.2s':'Plaćanje karticom ili bankovnom doznakom. Senior EU stručnost po dijelu cijene američkih agencija.',
       'trust.3t':'NDA standardno','trust.3s':'Vaš kod i intelektualno vlasništvo su vaši od prvog dana. NDA potpisujemo prije prvog poziva.',
-      'proof.label':'Dokaz, ne obećanja','proof.h2':'Vlastiti softver koji je u produkciji.','proof.desc':'Većina agencija pokazuje makete. Mi objavljujemo Mac aplikacije pod svojim imenom — skinite bilo koju, pokrenite je i procijenite našu izradu prije nego potrošite ijedan cent.',
-      'proof.a1':'Živo praćenje CPU-a, RAM-a i SSD-a u macOS traci izbornika. Oko 45 MB RAM-a, bez balasta.',
-      'proof.a2':'Lokalno knjigovodstvo koje AI-jem čita račune i uparuje plaćanja — sve na vašem računalu. Bez SaaS-a.',
-      'proof.a3':'Lagan preglednik s naglaskom na privatnost, izrađen nativno za Apple Silicon.',
-      'proof.a4':'Sakrijte ikone u traci izbornika jednim klikom. Bez privatnih API-ja i Accessibility dozvola.',
-      'proof.a5':'Zaključajte macOS Dock da se više nikad ne pomakne, ne promijeni veličinu ni raspored.',
-      'proof.a6':'Držite Mac budnim kad vam treba. Jedan klik u traci izbornika.',
-      'proof.note':'Svaka aplikacija potpisana je Developer ID certifikatom i notarizirana kod Applea, pa se otvara bez upozorenja. Nekoliko ih je <a href="/apps/">besplatno i otvorenog koda</a> — pročitajte naš Swift prije nego nas angažirate.',
       'testi.label':'Reference klijenata','testi.h2':'Što klijenti kažu o suradnji s nama','testi.desc':'Svaki citat doslovno je preuzet iz potpisanog referentnog pisma ili preporuke na LinkedInu. Neke od ovih suradnji traju četiri i pet godina.',
-      'ai.tag':'AI-potencirani razvoj',
-      'ai.h2':'Radimo <em>5× brže</em><br/>jer koristimo AI.<br/>Vi plaćate manje, dobivate više.',
-      'ai.desc':'Dok drugi još uvijek kopiraju rješenja sa Stack Overflowa, mi smo integrirali AI u svaki sloj našeg radnog tijeka — od dizajnerske ideje do generiranja koda, testiranja i SEO-a. Rezultat? Viša kvaliteta, kraći rokovi i bolje cijene.',
-      'ai.b1.title':'Drastično kraće vrijeme isporuke','ai.b1.desc':'AI preuzima repetitivne zadatke — boilerplate, dokumentaciju, generiranje testova — tako da se naši inženjeri fokusiraju na arhitekturu i strategiju koja zaista pomiče granice.',
-      'ai.b2.title':'Viša kvaliteta, manje grešaka','ai.b2.desc':'AI-potpomognuti pregled koda i automatsko testiranje otkrivaju probleme prije nego dostignu produkciju. Svaki redak koda pregledavamo dvaput — jednom mi, jednom stroj.',
-      'ai.b3.title':'Bolje cijene za vas','ai.b3.desc':'Dobitci od učinkovitosti direktno se pretvaraju u uštedine koje prenosimo vama. Dobivate rezultate enterprise kvalitete po konkurentnoj cijeni — bez kompromisa.',
-      'ai.b4.title':'AI-vođena SEO i sadržajna strategija','ai.b4.desc':'Koristimo AI za analizu konkurencije, pronalazak keyword praznina i kreiranje sadržajnih strategija koje se rangiraju — pretvarajući vašu stranicu u pravi prihodni kanal.',
-      'ai.m1':'Brža isporuka','ai.m2':'Niži troškovi','ai.m3':'Manje grešaka','ai.m4':'SEO rezultati',
-      'svc.label':'Što radimo','svc.h2':'Usluge izgrađene oko vašeg rasta','svc.desc':'Četiri načina kako se uključujemo u vaše poslovanje — od kompletne izrade weba do kontinuiranog SEO-a i senior tehničkog vodstva. Recite nam gdje ste; preuzimamo odatle.',
-      'svc.1.title':'Web, mobilne i desktop aplikacije','svc.1.desc':'Web stranice, mobilne aplikacije i native desktop softver — građeni da pomiču metrike koje su važne: konverzije, zadržavanje i prihod. Jedan senior tim na svakoj platformi na kojoj radite.',
-      'svc.2.title':'Digitalna transformacija','svc.2.desc':'Izgradili ste odličan brend — vaša digitalna prisutnost treba to odražavati i podići na novu razinu. Svaki element savršeno se usklađuje s glasom vašeg brenda i poslovnim ciljevima.',
-      'svc.3.title':'Optimizacija za tražilice (SEO)','svc.3.desc':'Podatkama vođene SEO strategije koje vašu web stranicu pretvaraju u organski prihodni kanal. Brinemo o svemu — od tehničkih audita do sadržajne strategije i izgradnje linkova.',
-      'svc.4.title':'Strategija i savjetovanje','svc.4.desc':'U kojoj god fazi projekta bili, možemo doprinijeti. Dizajn, razvoj ili savjetovanje — pomažemo vam napredovati i donositi prave odluke brže.',
-      'caps.label':'Naš stack','caps.h2':'Full-stack sposobnosti',
-      'certs.label':'Vjerodostojnost','certs.h2':'Naši certifikati govore sami za sebe','certs.desc':'Svaki stručnjak u našem timu ima duboku tehničku pozadinu — od hardvera do high-level softvera. Naši certifikati odražavaju godine iskustva.',
-      'about.label':'O Co Digitu','about.h2':'Bez forme bez sadržaja — isporučujemo oboje.',
-      'about.p1':'Spajamo formu i funkciju kako bismo stvorili nešto što izgleda sjajno i funkcionira još bolje. Svaki stručnjak u našem timu ima duboku tehničku pozadinu — sve do hardvera i mikrokontrolera. To nas stavlja daleko iznad industrijske baseline.',
-      'about.p2':'Vjerujemo i u transfer znanja te smo aktivno sudjelovali u gostujućim predavanjima — od srednjih škola do sveučilišta. To iskustvo naučilo nas je kako pristupiti svakom klijentu jasno i probiti se kroz tehničku složenost.',
-      'about.founder':'Co Digit vodi Marino Glazar, senior softverski inženjer s više od 15 godina iskustva u isporuci web, mobilnih i nativnih aplikacija.',
-      'about.pt1':'Razvijte svoje digitalno poslovanje','about.pt2':'Razvoj strategije i savjetovanje','about.pt3':'Povežite se s više online kupaca','about.pt4':'Kontinuirana podrška, dugoročno partnerstvo','about.pt5':'AI-ubrzana isporuka na svakom projektu',
-      'contact.label':'Kontaktirajte nas','contact.h2':'Izgradimo nešto sjajno zajedno.','contact.p':'Znate tko smo. Sada razgovarajmo o vama. Ako imate projekt na umu ili jednostavno želite saznati više, javite nam se i krenimo.',
+      'svc.label':'Kako radimo','svc.h2':'Tri načina suradnje','svc.desc':'Većina klijenata krene s jednim seniorskim inženjerom u svom timu i s nama ostane godinama. Ako prvo želite drugo mišljenje, krenite s pozivom.',
+      'svc.1.title':'Seniorski inženjer u vašem timu','svc.1.desc':'Developer s punim radnim vremenom koji dolazi na vaše standupove, radi u vašem repozitoriju i sudjeluje u vašem code reviewu, u vašem radnom vremenu. Naplata mjesečno u USD ili EUR.','svc.1.link':'Kako to funkcionira →',
+      'svc.2.title':'Proizvod izrađen od početka do kraja','svc.2.desc':'Web ili mobilni proizvod od prve arhitektonske odluke do produkcije. Kod je u vašem repozitoriju od prvog dana, a primopredaja je dokumentirana.','svc.2.link':'Izrada po mjeri od $20.000 →',
+      'svc.3.title':'Tehnički savjet prije odluke','svc.3.desc':'Strateški sastanak od 40 minuta ili pisani plan projekta kad vam treba pogled izvana na arhitekturu, tehnologije, rokove ili budžet.','svc.3.link':'Sastanci od $349 →',
+      'work.label':'Odabrani projekti','work.h2':'Nedavni projekti, riječima klijenata','work.desc':'Sve ispod preuzeto je iz onoga što su ovi klijenti javno napisali o nama.',
+      'work.1.title':'Migracija frontenda i alati za rast platforme s plaćanjima','work.1.desc':'Ključni korisnički tokovi, uključujući checkout, prebačeni su s Django predložaka na Astro frontend s FastAPI backendom. Izrađena je osnova A/B testiranja, praćenje funnela, vaučeri i CRM integracije.',
+      'work.2.title':'Full-stack WordPress unutar razvojnog tima','work.2.desc':'Rad kao full-stack WordPress developer u razvojnom timu Game Loungea, izravno pod voditeljem razvoja.',
+      'work.3.title':'Četiri godine brige o svim stranicama','work.3.desc':'Dizajn, hosting, SSL, SEO i backupi njihovih WordPress stranica, više od četiri godine u rukama jednog tima.',
+      'about.label':'O Co Digitu','about.h2':'Mali seniorski tim koji vodi inženjer.',
+      'about.founder':'Co Digit je softverska tvrtka iz Zagreba koju vodi Marino Glazar, seniorski softverski inženjer s više od 15 godina iskustva u isporuci web, mobilnih i nativnih aplikacija.',
+      'about.p1':'Namjerno smo mali: razgovarate s ljudima koji pišu vaš kod. Pozadina nam seže do hardvera i mikrokontrolera, a držali smo i gostujuća predavanja u srednjim školama i na fakultetima, pa tehničke kompromise objašnjavamo jednostavnim jezikom.',
+      'about.p2':'AI alate koristimo svaki dan za code review, testove i dokumentaciju, a izrađujemo i <a href="/services/ai-integration" style="color:var(--text);">AI funkcije u proizvodima klijenata</a>. Svaku promjenu prije objave pregleda čovjek.',
+      'contact.label':'Javite se','contact.h2':'Recite nam što vam treba.','contact.p':'Dovoljno je nekoliko rečenica: što radite, koje tehnologije koristite i, ako znate, kakav je rok. Iskreno ćemo vam reći odgovaramo li vam.',
       'contact.address':'Adresa','contact.company':'Tvrtka','contact.website':'Web stranica',
       'contact.name':'Ime *','contact.companyField':'Tvrtka','contact.email':'Email *',
       'contact.select':'— Što vas zanima? —',
-      'contact.opt1':'Web dizajn i razvoj','contact.opt2':'Strategija i savjetovanje','contact.opt3':'Optimizacija za tražilice (SEO)','contact.opt4':'Digitalna transformacija','contact.opt5':'AI rješenja','contact.opt6':'Ostalo',
+      'contact.opt1':'Seniorski inženjer u našem timu','contact.opt2':'Izrada proizvoda za nas','contact.opt3':'Tehnički savjet ili drugo mišljenje','contact.opt4':'AI funkcije u našem proizvodu','contact.opt5':'Nešto drugo',
       'contact.message':'Opišite nam vaš projekt *','contact.send':'Pošalji poruku','contact.sending':'Slanje…','contact.success':'Poruka je poslana. Uskoro ćemo odgovoriti.',
       'contact.reply':'Očekujte osobni odgovor unutar jednog radnog dana.','contact.full':'Trebate više informacija? Otvorite punu kontakt stranicu','contact.privacy':'Ove podatke koristimo samo za odgovor na vaš upit.','contact.error':'Slanje nije uspjelo. Pokušajte ponovno ili pišite na marino@codigit.io.',
-      'footer.services':'Mogućnosti','footer.ai':'AI','footer.about':'O nama','footer.contact':'Kontakt','footer.cookies':'Politika kolačića','footer.privacy':'Politika privatnosti',
+      'footer.services':'Kako radimo','footer.svcpage':'Usluge','footer.about':'O nama','footer.contact':'Kontakt','footer.cookies':'Politika kolačića','footer.privacy':'Politika privatnosti',
       'footer.copy':'© 2026 Co Digit d.o.o. · Zagreb, Hrvatska',
       'cookie.p':'<span class="cookie-why">Koristimo kolačiće kako bismo poboljšali vaše iskustvo.</span> <a href="/cookie-policy">Više o kolačićima</a>',
       'cookie.accept':'Prihvati sve','cookie.decline':'Odbij',
@@ -2110,7 +1663,7 @@
   "name": "Co Digit",
   "url": "https://codigit.io",
   "logo": "https://codigit.io/logo.svg",
-  "description": "AI-powered web development, digital transformation, and SEO in Zagreb, Croatia.",
+  "description": "Senior full-stack software engineers in Zagreb, Croatia, working embedded in US, UK and EU product teams.",
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Zagreb",
